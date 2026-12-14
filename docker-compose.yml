@@ -1,13 +1,13 @@
 services:
   app:
     build: .
-    image: eersay/ete-node-app:1.0.0
+    image: eersay/ete-node-app:1.1.0
     container_name: catsdogs-app
     ports:
       - "8085:3000"
     environment:
       MONGO_URL: mongodb://mongo:27017
-      APP_VERSION: 1.0.0
+      APP_VERSION: 1.1.0
     depends_on:
       mongo:
         condition: service_healthy
